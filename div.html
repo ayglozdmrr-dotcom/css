@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DİV ve background</title>
+</head>
+<style>
+    /* iki divin nasıl yan yana geldiğini gösterdik */
+    .kapsayıcı{
+        display:flex;
+        gap: 10px;
+    }
+    /* div ile yaptığımız boxın içine yazı yazıp ortaladık renk verdik */
+    .kutu1{
+        background-color: black;
+        color: aliceblue;
+        width: 200px;
+        height: 200px;
+        text-align: center;
+        margin-bottom: px;
+    }
+    /* div ile yaptığımız bloğun içinde görsel koyduk içine sığdırdık size ve position ile birlikte */
+    .kutu2{
+        background-image: url(rava.jpg.png);
+        width: 200px;
+        height: 200px;
+        background-size: cover;
+        background-position: center;
+    }
+    /* kutu kenarlığı gösterdir */
+    .kutu3{
+        background-color: blueviolet;
+        border: 5px solid black;
+        width: 200px;
+        height: 200px;
+
+    }
+    /* bu divde ise border-radius kullanarak kutunun kenarlarını yumuşatup yuvarlak haline getirdik */
+    .kutu4{
+        background-color: black;
+        width: 200px;
+        height: 200px;
+        border-radius: 50%;
+    }
+</style>
+<body>
+    <div class="kapsayıcı">
+    <div class="kutu1"><h1>DİV NEDİR?</h1>
+        Bu kutu içerisinde yazılanlar div etiketini örneğidir. div etiketi blok görevindedir.</div>
+        <div class="kutu2"> </div>
+     <div class="kutu3"></div>
+     <div class="kutu4"></div>
+</div>
+
+       
+</body>
+</html>
