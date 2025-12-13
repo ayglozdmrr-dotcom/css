@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .kutu1, .kutu2, .kutu3 ,.kutu4{
+            /* burda kutları iç içe hizzaladık sakın utunuma  */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-sizing: border-box;
+
+        }
+        .kutu1{
+           
+            width: 400px;
+            height: 400px;
+            border: 2px solid #333;
+            background: #ccefff;
+            aspect-ratio: 1/1;
+        }
+        .kutu2{
+            
+            width: 300px;
+            height: 300px;
+            border: 2px solid #000;
+            background: #000;
+          
+
+        }
+           .kutu3{
+           
+            width: 200px;
+            height: 200px;
+            border: 2px solid black;
+            background: #c0392b;
+
+          
+
+        }
+           .kutu4{
+            width: 100px;
+            height: 100px;
+            border: 2px solid black;
+
+            background-image: url(rava.jpg.png);
+            background-size: cover; /* kutuyu doldurur */
+            background-position: center;
+            /* kutuyu ortalar  */
+            background-repeat: no-repeat;
+            /* gölge */
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0);
+            /* animasyon */
+            transition: all 0.3s ease;
+        }
+        .kutu4:hover{
+            /* hover efekti */
+            transform: scale(1.1);
+            box-shadow: 0 0 25px rgba(0, 0, 0, 0);
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="kutu1">
+        <div class="kutu2">
+            <div class="kutu3">
+                <div class="kutu4"></div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
